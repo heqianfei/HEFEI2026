@@ -1,0 +1,66 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/RoleSelectPage.tsx"
+    },
+    {
+      "path": "/login",
+      "src": "src/pages/CertificationPage.tsx"
+    },
+    {
+      "path": "/main/learn",
+      "src": "src/pages/StudentPage.tsx"
+    },
+    {
+      "path": "/main/teach",
+      "src": "src/pages/TeacherPage.tsx"
+    },
+    {
+      "path": "/main/community",
+      "src": "src/pages/CommunityPage.tsx"
+    },
+    {
+      "path": "/main/profile",
+      "src": "src/pages/ProfilePage.tsx"
+    },
+    {
+      "path": "/main/wrong-notes",
+      "src": "src/pages/WrongNotesPage.tsx"
+    },
+    {
+      "path": "/main/schedule",
+      "src": "src/pages/SchedulePage.tsx"
+    },
+    {
+      "path": "/main/join-class",
+      "src": "src/pages/JoinClassPage.tsx"
+    },
+    {
+      "path": "/main/class-manage",
+      "src": "src/pages/ClassManagementPage.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "TopBar",
+      "src": "src/components/TopBar.tsx"
+    },
+    {
+      "name": "TabBar",
+      "src": "src/components/TabBar.tsx"
+    },
+    {
+      "name": "CourseCard",
+      "src": "src/components/CourseCard.tsx"
+    },
+    {
+      "name": "HomeworkCard",
+      "src": "src/components/HomeworkCard.tsx"
+    },
+    {
+      "name": "RecordCourseModal",
+      "src": "src/components/RecordCourseModal.tsx"
+    }
+  ]
+}
